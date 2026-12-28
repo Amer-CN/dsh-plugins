@@ -25,7 +25,7 @@
       "repository": {
         "url": "https://github.com/Amer-CN/dsh-token-insights"
       },
-      "icon": "https://raw.githubusercontent.com/Amer-CN/dsh-token-insights/main/icon.svg",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idXNhZ2UtdGl0bGUgdXNhZ2UtZGVzYyI+CiAgPHRpdGxlIGlkPSJ1c2FnZS10aXRsZSI+VXNhZ2Ugc3RhdGlzdGljczwvdGl0bGU+CiAgPGRlc2MgaWQ9InVzYWdlLWRlc2MiPlRocmVlIGFzY2VuZGluZyBibHVlIGJhcnMgZm9yIHRva2VuIHVzYWdlLjwvZGVzYz4KICA8cGF0aCBkPSJNNi41IDI4aDIzIiBzdHJva2U9InVybCgjdXNhZ2UtbmF0aXZlLWdyYWRpZW50KSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxyZWN0IHg9IjgiIHk9IjIxIiB3aWR0aD0iNC41IiBoZWlnaHQ9IjciIHJ4PSIyLjI1IiBmaWxsPSJ1cmwoI3VzYWdlLW5hdGl2ZS1ncmFkaWVudCkiLz4KICA8cmVjdCB4PSIxNS43NSIgeT0iMTUiIHdpZHRoPSI0LjUiIGhlaWdodD0iMTMiIHJ4PSIyLjI1IiBmaWxsPSJ1cmwoI3VzYWdlLW5hdGl2ZS1ncmFkaWVudCkiLz4KICA8cmVjdCB4PSIyMy41IiB5PSI4IiB3aWR0aD0iNC41IiBoZWlnaHQ9IjIwIiByeD0iMi4yNSIgZmlsbD0idXJsKCN1c2FnZS1uYXRpdmUtZ3JhZGllbnQpIi8+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InVzYWdlLW5hdGl2ZS1ncmFkaWVudCIgeDE9IjgiIHkxPSI4IiB4Mj0iMjgiIHkyPSIyOCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjNjdDN0ZFIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzRBNjVFOCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+Cjwvc3ZnPgo=",
       "metadata": {
         "keywords": [
           "dsh",
