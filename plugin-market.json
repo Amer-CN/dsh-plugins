@@ -219,7 +219,7 @@
             "commit": "a60af08d669e59bf5d5e878ad20a40fd361ed2c5"
           },
           "engines": {
-            "dsh": ">=0.4.0-rc.1"
+            "dsh": "0.4.0-rc.1"
           }
         },
         {
