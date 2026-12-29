@@ -211,12 +211,12 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1798515461,
+          "version": "0.1.2",
+          "publishTimestamp": 1798517418,
           "source": {
             "type": "git",
             "url": "https://github.com/Amer-CN/dsh-next-prompt.git",
-            "commit": "614d86657bb0c1e9a0b761ad31d7dbc6c38a6345"
+            "commit": "04e8c992f2660db2567380b8aad39a4268a0bb5c"
           },
           "engines": {
             "dsh": ">=0.4.0-rc.1"
