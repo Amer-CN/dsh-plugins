@@ -180,6 +180,49 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-next-prompt",
+      "title": {
+        "en": "Next Prompt",
+        "zh": "下一句建议"
+      },
+      "description": {
+        "en": "Provides up to three editable follow-up message suggestions after a completed turn. Tab fills the draft; it never sends.",
+        "zh": "在一轮对话正常完成后提供最多三条可编辑的后续消息建议。Tab 只填入草稿，不会发送。"
+      },
+      "author": "Amer-CN",
+      "homepage": "https://github.com/Amer-CN/dsh-next-prompt",
+      "repository": {
+        "url": "https://github.com/Amer-CN/dsh-next-prompt"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+TmV4dCBQcm9tcHQ8L3RpdGxlPgogIDxkZXNjIGlkPSJkZXNjIj5Ud28gcHJvbXB0IGxpbmVzIGxlYWQgaW50byBhIGZvcndhcmQgZm9sZC48L2Rlc2M+CiAgPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiByeD0iOCIgZmlsbD0iI0Q4RTVGOCIvPgogIDxyZWN0IHg9IjQiIHk9IjQiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyOCIgcng9IjciIGZpbGw9IiNFREY1RkYiLz4KICA8cmVjdCB4PSI5IiB5PSIxMC41IiB3aWR0aD0iMTUiIGhlaWdodD0iMy44IiByeD0iMS45IiBmaWxsPSIjMjQ1QkRCIi8+CiAgPHJlY3QgeD0iOSIgeT0iMTkuMzUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIzLjgiIHJ4PSIxLjkiIGZpbGw9IiMwMDdFODAiLz4KICA8cGF0aCBmaWxsPSIjMDA3RTgwIiBkPSJNMjMuNTkgMTUuNjZsNC4yNSA0LjI1YTEuOSAxLjkgMCAwIDEgMCAyLjY4bC00LjI1IDQuMjVhMS45IDEuOSAwIDAgMS0yLjY4LTIuNjhsMi45MS0yLjkxLTIuOTEtMi45MWExLjkgMS45IDAgMCAxIDIuNjgtMi42OFoiLz4KPC9zdmc+Cg==",
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "dsh-plugin",
+          "next-prompt",
+          "composer",
+          "下一句建议"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1798515461,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Amer-CN/dsh-next-prompt.git",
+            "commit": "614d86657bb0c1e9a0b761ad31d7dbc6c38a6345"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1"
+          }
+        }
+      ]
     }
   ]
 }
