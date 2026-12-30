@@ -196,12 +196,12 @@
     {
       "name": "dsh-next-prompt",
       "title": {
-        "en": "Next Prompt",
-        "zh": "下一句建议"
+        "en": "Next Prompt (legacy Git)",
+        "zh": "下一句建议（旧版 Git）"
       },
       "description": {
-        "en": "Provides up to three editable follow-up message suggestions after a completed turn. Tab fills the draft; it never sends.",
-        "zh": "在一轮对话正常完成后提供最多三条可编辑的后续消息建议。Tab 只填入草稿，不会发送。"
+        "en": "Legacy Git releases of Next Prompt. For new installs, choose @amer994/dsh-next-prompt (npm) for DSH's native update checks.",
+        "zh": "保留下一句建议的旧 Git 版本。新安装请选择 npm 包 @amer994/dsh-next-prompt，以使用 DSH 原生更新检查。"
       },
       "author": "Amer-CN",
       "homepage": "https://github.com/Amer-CN/dsh-next-prompt",
@@ -256,6 +256,39 @@
           },
           "engines": {
             "dsh": ">=0.4.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@amer994/dsh-next-prompt",
+      "title": {
+        "en": "Next Prompt",
+        "zh": "下一句建议"
+      },
+      "description": {
+        "en": "Offers editable follow-up suggestions using the model from the completed turn. Tab fills the draft without sending. Suggestions are off by default.",
+        "zh": "使用刚完成回合的模型生成可编辑的下一句建议。Tab 只填入草稿，不会发送。建议默认关闭。"
+      },
+      "author": "Amer-CN",
+      "homepage": "https://github.com/Amer-CN/dsh-next-prompt",
+      "repository": {
+        "url": "https://github.com/Amer-CN/dsh-next-prompt"
+      },
+      "icon": "https://raw.githubusercontent.com/Amer-CN/dsh-next-prompt/223b4112f73d7370b5dadb6a1d79c9750facce0d/icon.svg",
+      "metadata": {
+        "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "next-prompt", "composer", "下一句建议"]
+      },
+      "versions": [
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1798640280,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": "^0.4.1-alpha.1"
           }
         }
       ]
