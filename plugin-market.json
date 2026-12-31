@@ -275,11 +275,22 @@
       "repository": {
         "url": "https://github.com/Amer-CN/dsh-next-prompt"
       },
-      "icon": "https://raw.githubusercontent.com/Amer-CN/dsh-next-prompt/223b4112f73d7370b5dadb6a1d79c9750facce0d/icon.svg",
+      "icon": "https://raw.githubusercontent.com/Amer-CN/dsh-next-prompt/9119f5ecdc958a73eb3fc6655097e4bd96b38d48/icon.svg",
       "metadata": {
         "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "next-prompt", "composer", "下一句建议"]
       },
       "versions": [
+        {
+          "version": "0.1.6",
+          "publishTimestamp": 1798685812,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": "^0.4.1-alpha.1"
+          }
+        },
         {
           "version": "0.1.5",
           "publishTimestamp": 1798640280,
