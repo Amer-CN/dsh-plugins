@@ -267,19 +267,30 @@
         "zh": "下一句建议"
       },
       "description": {
-        "en": "Offers editable follow-up suggestions using the model from the completed turn. Tab fills the draft without sending. Suggestions are off by default.",
-        "zh": "使用刚完成回合的模型生成可编辑的下一句建议。Tab 只填入草稿，不会发送。建议默认关闭。"
+        "en": "While the plugin is active, offers editable follow-up suggestions for eligible completed turns using that turn's model. Tab fills the draft without sending. Additional model requests may incur provider charges.",
+        "zh": "插件启用后，为符合条件的完成回合使用该回合的模型提供可编辑的下一句建议。Tab 只填入草稿，不会发送；额外模型请求可能产生服务费用。"
       },
       "author": "Amer-CN",
       "homepage": "https://github.com/Amer-CN/dsh-next-prompt",
       "repository": {
         "url": "https://github.com/Amer-CN/dsh-next-prompt"
       },
-      "icon": "https://raw.githubusercontent.com/Amer-CN/dsh-next-prompt/9119f5ecdc958a73eb3fc6655097e4bd96b38d48/icon.svg",
+      "icon": "https://raw.githubusercontent.com/Amer-CN/dsh-next-prompt/bdb6ba698df43ae31dad3bf3bdfc87caf065b66d/icon.svg",
       "metadata": {
         "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "next-prompt", "composer", "下一句建议"]
       },
       "versions": [
+        {
+          "version": "0.1.7",
+          "publishTimestamp": 1798796937,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": "^0.4.1-alpha.1"
+          }
+        },
         {
           "version": "0.1.6",
           "publishTimestamp": 1798685812,
